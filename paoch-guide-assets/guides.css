@@ -100,3 +100,9 @@
   }
   #features .feature-card:last-child { scroll-snap-align: end; }
 }
+
+/* Place the introduction immediately above the download badges on phones. */
+@media (max-width: 650px) {
+  .hero > .hero-art { grid-row: 3; margin: 16px auto 0; }
+  .hero .hero-copy > .hero-lede { grid-row: 4; margin: 12px auto 22px; }
+}
