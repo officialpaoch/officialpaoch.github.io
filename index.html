@@ -147,6 +147,7 @@
     }
   </style>
   <script src="paoch-additions/additions.js" defer></script>
+<link rel="stylesheet" href="/paoch-guide-assets/guides.css">
 </head>
 <body class="home">
   <header class="site-header">
@@ -155,7 +156,7 @@
         <img src="assets/app-icon.png" alt="PAOCH app icon" width="42" height="42">
         <span>Paoch</span>
       </a>
-      <nav aria-label="Primary navigation">
+      <nav aria-label="Primary navigation"><a href="/guides/">Guides</a>
         <a class="nav-faq" href="#paoch-faq">FAQ</a>
         <a href="privacy-policy.html">Privacy</a>
         <div class="nav-download">
@@ -305,10 +306,11 @@
     <!-- PAOCH HOMEPAGE ADDITIONS START -->
     <section class="paoch-add-details section-shell" aria-labelledby="paoch-yours-heading">
       <div class="section-heading paoch-add-matched-heading"><p class="eyebrow"><span aria-hidden="true"></span>The little details make it yours</p><h2 id="paoch-yours-heading">Make a little space <br><em>for your kind of beauty.</em></h2><p>Keep it in sight. Make it yours. Share a little love.</p></div>
-      <div class="paoch-add-gallery" tabindex="0" role="region" aria-label="PAOCH widgets, customization and sharing screenshots. Scroll horizontally on small screens.">
-        <figure><img src="paoch-additions/screen-6.webp" width="941" height="2048" alt="Always in sight: PAOCH Home Screen widget showing beauty products and a cream pouch" loading="lazy"><figcaption><span>01</span> A little beauty on your Home Screen</figcaption></figure>
-        <figure><img src="paoch-additions/screen-7.webp" width="941" height="2048" alt="Make your PAOCH your own: choose pouch styles and a color palette to personalize your home" loading="lazy"><figcaption><span>02</span> Your colors. Your pouch. Your mood.</figcaption></figure>
-        <figure><img src="paoch-additions/screen-8.webp" width="941" height="2048" alt="Share the products you love: PAOCH beauty products shared through a message" loading="lazy"><figcaption><span>03</span> Good favorites are worth sharing</figcaption></figure>
+      <div class="paoch-add-gallery" id="paoch-feature-gallery" tabindex="0" role="region" aria-label="PAOCH widgets, wishlist, customization and sharing"><figure><img src="/paoch-guide-assets/home-widget.webp" width="941" height="2048" alt="Always in sight: PAOCH Home Screen widget showing beauty products and a cream pouch" loading="lazy"><figcaption>A little beauty on your Home Screen</figcaption></figure><figure><img src="/paoch-guide-assets/routine-widget.webp" width="942" height="2048" alt="PAOCH Routines widget on an iPhone Home Screen" loading="lazy"><figcaption>Check off your beauty routines<small>See what’s on your beauty schedule and check off routines right from your iPhone Home Screen.</small></figcaption></figure><figure><img src="/paoch-guide-assets/wishlist.webp" width="942" height="2048" alt="PAOCH Wishlist showing beauty product folders" loading="lazy"><figcaption>Save your beauty finds for later<small>Organize your finds into folders, then move a product to your Collection when you buy it.</small></figcaption></figure><figure><img src="/paoch-guide-assets/customize.webp" width="941" height="2048" alt="Make your PAOCH your own: choose pouch styles and a color palette to personalize your home" loading="lazy"><figcaption>Your colors. Your pouch. Your mood.</figcaption></figure><figure><img src="/paoch-guide-assets/sharing.webp" width="941" height="2048" alt="Share the products you love: PAOCH beauty products shared through a message" loading="lazy"><figcaption>Good favorites are worth sharing</figcaption></figure></div>
+      <div class="paoch-gallery-controls" hidden>
+        <button type="button" aria-label="Previous feature" aria-controls="paoch-feature-gallery" disabled>‹</button>
+        <button class="paoch-gallery-playback" type="button" aria-label="Pause automatic scrolling" aria-controls="paoch-feature-gallery"></button>
+        <button type="button" aria-label="Next feature" aria-controls="paoch-feature-gallery">›</button>
       </div>
       <p class="paoch-add-gallery-hint" aria-hidden="true">A little more to see. Swipe to explore →</p>
     </section>
@@ -319,17 +321,23 @@
         <div class="paoch-add-switch" role="group" aria-label="Explore period after opening labels"><button type="button" data-paoch-months="6" aria-pressed="false">6M</button><button type="button" data-paoch-months="12" aria-pressed="true">12M</button><button type="button" data-paoch-months="24" aria-pressed="false">24M</button></div>
         <p class="paoch-add-output" id="paoch-pao-output" aria-live="polite">12M = 12 months after opening</p>
       </div>
-      <div class="paoch-add-copy"><p class="paoch-add-eyebrow">A quick beauty note</p><h2 class="paoch-add-title" id="paoch-pao-heading">That little jar <br>means something.</h2><p>Seen a tiny open jar with <strong>6M, 12M or 24M</strong> on your makeup or skincare? That's the <strong>period after opening (PAO)</strong>: the manufacturer's recommended time to use the product after opening it.</p><p>PAOCH connects that timeline to the date you opened your product, so you can keep track without keeping it all in your head.</p><p class="paoch-add-note">PAO differs from a printed expiry date. Follow the product label and manufacturer's guidance. A date tracker cannot determine a product's condition or safety.</p></div>
+      <div class="paoch-add-copy"><p class="paoch-add-eyebrow">A quick beauty note</p><h2 class="paoch-add-title" id="paoch-pao-heading">That little jar <br>means something.</h2><p>Seen a tiny open jar with <strong>6M, 12M or 24M</strong> on your makeup or skincare? That's the <strong>period after opening (PAO)</strong>: the manufacturer's recommended time to use the product after opening it.</p><p>PAOCH connects that timeline to the date you opened your product, so you can keep track without keeping it all in your head.</p><p class="paoch-add-note">PAO differs from a printed expiry date. Follow the product label and manufacturer's guidance. A date tracker cannot determine a product's condition or safety.</p><a class="guide-link" href="/guides/what-does-the-pao-symbol-mean/">What Does the PAO Symbol Mean?</a></div>
     </div></section>
 
+<section class="section-shell guides-home" id="beauty-guides">
+<div class="section-heading paoch-add-matched-heading"><p class="eyebrow"><span aria-hidden="true"></span>Beauty guides</p>
+<h2>Make more of the beauty <em>you own.</em></h2>
+<p>Practical guides for sorting your makeup, keeping track of expiry dates, and making room for the products you reach for most.</p></div>
+<div class="guide-cards"><a class="guide-card" href="/guides/track-makeup-expiration-dates/"><h3>How to Track Makeup Expiration Dates</h3><p>Learn how to record makeup opening dates, read PAO labels, and set reminders with a simple system for your beauty collection.</p></a><a class="guide-card" href="/guides/makeup-decluttering-checklist/"><h3>The Ultimate Makeup Decluttering Checklist</h3><p>Declutter your makeup one category at a time with a checklist for daily favourites, duplicates, unopened backups, and products to review.</p></a><a class="guide-card" href="/guides/project-pan-2027/"><h3>How to Start Project Pan in 2027</h3><p>Start a 2027 Project Pan with three products, realistic goals, and a monthly check-in you can keep up with.</p></a><a class="guide-card" href="/guides/organize-makeup-collection/"><h3>How to Organize Your Makeup Collection</h3><p>Organize your makeup by category, how often you use it, and what you want to reach for next. Start with the space you already have.</p></a><a class="guide-card" href="/guides/track-beauty-spending/"><h3>Best Ways to Track Your Beauty Spending</h3><p>Track makeup and skincare purchases, separate restocks from new finds, and review your beauty spending by month and category.</p></a><a class="guide-card" href="/guides/what-does-the-pao-symbol-mean/"><h3>What Does the PAO Symbol Mean?</h3><p>Learn what 6M, 12M, and 24M mean on the open-jar symbol and how period after opening differs from a printed expiry date.</p></a><a class="guide-card" href="/guides/free-makeup-inventory-checklist/"><h3>Free Makeup Inventory Checklist</h3><p>Download a free makeup inventory checklist to record products, shades, opening dates, PAO, printed expiry dates, and purchase prices.</p></a><a class="guide-card" href="/guides/makeup-expiration-chart/"><h3>Makeup Expiration Chart: How Long Does Makeup Last?</h3><p>Check typical replacement timelines for mascara, foundation, lipstick, and powders, and learn when to follow the date on your product.</p></a><a class="guide-card" href="/guides/does-unopened-makeup-expire/"><h3>Does Unopened Makeup Expire? What to Check Before You Open It</h3><p>Find out whether sealed makeup expires, what the open-jar symbol tells you, and what to check when you can’t find a printed date.</p></a></div>
+</section>
     <section class="paoch-add-faq section-shell" id="paoch-faq" aria-labelledby="paoch-faq-heading"><div class="paoch-add-faq-grid">
-      <div class="paoch-add-faq-intro"><p class="paoch-add-eyebrow">A few things you might wonder</p><h2 class="paoch-add-title" id="paoch-faq-heading">A little <br><em class="paoch-add-italic">more to know.</em></h2><p>Opening dates, PAO and all the little details in between.</p></div>
+      <div class="paoch-add-faq-intro"><p class="paoch-add-eyebrow">A few things you might wonder</p><h2 class="paoch-add-title" id="paoch-faq-heading">A little <br><em class="paoch-add-italic">more to know.</em></h2><p>Quick answers about PAOCH, from adding products to setting reminders.</p></div>
       <div class="paoch-add-faq-items">
         <details><summary>What is a beauty expiry tracker?</summary><p>A beauty expiry tracker helps you record when you opened your makeup and skincare, track each product's period after opening (PAO) and get reminders as the recorded date approaches. PAOCH brings those records together with your beauty collection and routines.</p></details>
         <details><summary>How can I remember when I opened my skincare?</summary><p>Save the date you open a product in PAOCH and add its period after opening (PAO), following the label or manufacturer's guidance. PAOCH keeps the opening date with your product details and sends reminders as the recorded PAO date approaches.</p></details>
         <details><summary>How can I organize my makeup and skincare collection?</summary><p>PAOCH keeps makeup, skincare and other beauty products in one collection. Add products with a photo, a supported barcode or manual entry, then browse by category, brand or status. Keep opening dates and PAO details with each product, so you can choose what to use first and check what you own before buying more.</p></details>
-        <details><summary>Is PAO the same as an expiration date?</summary><p>No. PAO refers to the recommended period after opening for applicable products. A printed expiry or best-before date is a separate instruction. Always follow the product's labeling and manufacturer guidance.</p></details>
-        <details><summary>What if my product has no PAO symbol?</summary><p>Check its packaging and the manufacturer's guidance. You can enter product details manually in PAOCH, using the guidance for that specific product. Avoid assuming all beauty products have the same usable period.</p></details>
+        <details><summary>Is PAO the same as an expiration date?</summary><p>PAO starts when you first open a product. A printed expiry date is a separate calendar date. <a href="/guides/what-does-the-pao-symbol-mean/">Read the PAO guide</a>.</p></details>
+        <details><summary>What if my product has no PAO symbol?</summary><p>Check the packaging or ask the manufacturer for product-specific guidance. <a href="/guides/what-does-the-pao-symbol-mean/">Read the PAO guide</a>.</p></details>
         <details><summary>Can I build routines and use Home Screen widgets?</summary><p>Yes. Organize morning, evening and custom beauty routines, check off your steps and bring your collection to your Home Screen with widgets. Some features and widget sizes require PAOCH Pro.</p></details>
         <details><summary>Is PAOCH available on iPhone and iPad?</summary><p>Yes. You can find PAOCH on the App Store for iPhone and iPad. The App Store listing shows current device requirements and availability for your region.</p></details>
         <details><summary>Which languages does PAOCH support?</summary><p>PAOCH supports 40+ languages, including English, Korean, Japanese, Spanish, French and German. <a href="https://apps.apple.com/app/id6796895822">Check the App Store for the full, current language list.</a></p></details>
@@ -396,5 +404,6 @@
       });
     })();
   </script>
+<script src="/paoch-guide-assets/carousel.js" defer></script>
 </body>
 </html>

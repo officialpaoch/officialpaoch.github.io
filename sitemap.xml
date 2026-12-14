@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://officialpaoch.github.io/</loc>
@@ -14,5 +14,35 @@
   </url>
   <url>
     <loc>https://officialpaoch.github.io/open-source.html</loc>
+  </url>
+  <url>
+    <loc>https://officialpaoch.github.io/guides/</loc>
+  </url>
+  <url>
+    <loc>https://officialpaoch.github.io/guides/track-makeup-expiration-dates/</loc>
+  </url>
+  <url>
+    <loc>https://officialpaoch.github.io/guides/makeup-decluttering-checklist/</loc>
+  </url>
+  <url>
+    <loc>https://officialpaoch.github.io/guides/project-pan-2027/</loc>
+  </url>
+  <url>
+    <loc>https://officialpaoch.github.io/guides/organize-makeup-collection/</loc>
+  </url>
+  <url>
+    <loc>https://officialpaoch.github.io/guides/track-beauty-spending/</loc>
+  </url>
+  <url>
+    <loc>https://officialpaoch.github.io/guides/what-does-the-pao-symbol-mean/</loc>
+  </url>
+  <url>
+    <loc>https://officialpaoch.github.io/guides/free-makeup-inventory-checklist/</loc>
+  </url>
+  <url>
+    <loc>https://officialpaoch.github.io/guides/makeup-expiration-chart/</loc>
+  </url>
+  <url>
+    <loc>https://officialpaoch.github.io/guides/does-unopened-makeup-expire/</loc>
   </url>
 </urlset>
