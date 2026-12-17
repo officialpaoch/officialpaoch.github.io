@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- PAOCH website analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q9PNQ12WEF"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-Q9PNQ12WEF', {allow_google_signals: false, allow_ad_personalization_signals: false});
+</script>
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#fff8f7">
@@ -241,5 +250,20 @@ Regulation, Article 19 and Annex VII</a></p>
       });
     })();
   </script>
-<script>document.querySelectorAll('.walk-stores a').forEach(function(link){link.addEventListener('click',function(){var detail={store:link.dataset.store,placement:link.dataset.placement,guide:'track-makeup-expiration-dates'};window.dispatchEvent(new CustomEvent('paoch:store-click',{detail:detail}));if(typeof window.gtag==='function'){window.gtag('event','app_store_click',detail);}});});</script></body>
+<script>document.querySelectorAll('.walk-stores a').forEach(function(link){link.addEventListener('click',function(){var detail={store:link.dataset.store,placement:link.dataset.placement,guide:'track-makeup-expiration-dates'};window.dispatchEvent(new CustomEvent('paoch:store-click',{detail:detail}));if(typeof window.gtag==='function'){window.gtag('event','app_store_click',detail);}});});</script><script id="paoch-store-analytics">
+(function(){
+ document.addEventListener('click',function(event){
+  var link=event.target.closest && event.target.closest('a[href]');
+  if(!link) return;
+  // The walkthrough already sends app_store_click; do not duplicate it.
+  if(link.closest('.walk-stores')) return;
+  var target;try{target=new URL(link.href,location.href);}catch(e){return;}
+  var store=target.hostname==='apps.apple.com'?'ios':target.hostname==='play.google.com'?'android':null;
+  if(!store) return;
+  var placement=link.closest('header')?'header':link.closest('footer')?'footer':link.closest('.hero')?'hero':link.closest('#paoch-faq')?'faq':'content';
+  gtag('event','app_store_click',{store:store,placement:placement,guide:location.pathname.indexOf('/guides/')===0?location.pathname.split('/')[2]||'index':'home',transport_type:'beacon'});
+ });
+})();
+</script>
+</body>
 </html>
